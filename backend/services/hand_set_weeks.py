@@ -40,6 +40,15 @@ maratón y bájala a 57". So: easy to Wednesday, 4 x 8 min at marathon pace on
 Thursday, about 57 km, and the last long run is 2 hours steady, with no
 fast finish. No swims and no pressing: the shoulder (shoulder_guard).
 
+The 2026-11-30 week is two weeks from the race. The generated week put the
+marathon-pace run on Monday, the day after an 18 km long run at 165 bpm,
+had no long run (longest 55 min against the 75 the phase asks for, a gate
+warning that shipped anyway) and came to 35.6 km. Alex, 2026-11-30: "sí
+hazlo a mano". Easy Monday, 3 x 8 min at marathon pace on Thursday, 75 min
+on Sunday morning, about 38 km. The goal is sub-3:30 since that day; the
+week before he ran the marathon-pace reps at 4:30/km and 174-183 bpm, so
+the notes hold him to heart rate.
+
 Mid-week replans, adapt-today and triage still go through the LLM for the
 days they rewrite.
 """
@@ -109,7 +118,7 @@ def _cruise_reps(count):
     return steps
 
 
-def _mp_reps(count):
+def _mp_reps(count, cooldown="Easy jog"):
     steps = [{"type": "warmup", "duration": "15:00", "zone": 1, "description": "Easy jog"}]
     for i in range(count):
         steps.append({"type": "main", "duration": "08:00", "zone": 3,
@@ -117,7 +126,7 @@ def _mp_reps(count):
         if i < count - 1:
             steps.append({"type": "recovery", "duration": "02:00", "zone": 1,
                           "description": "Easy jog"})
-    steps.append({"type": "cooldown", "duration": "10:00", "zone": 1, "description": "Easy jog"})
+    steps.append({"type": "cooldown", "duration": "10:00", "zone": 1, "description": cooldown})
     return steps
 
 
@@ -521,6 +530,82 @@ HAND_SET_WEEKS = {
                 ],
                 "rationale": "Two weeks out: the last long run, and it stops at 2 hours. More distance now only adds fatigue.",
                 "coach_note": "Stop at 2 hours even if you feel great. Race breakfast and race gels, same timing as race day.",
+            },
+        },
+    },
+    date(2026, 11, 30): {
+        "week_summary": {
+            "focus": "Two weeks out: about 38 km, one marathon-pace session",
+            "rationale": (
+                "The three big weeks are done (57, 60 and 55 km). This week "
+                "drops to about 38 km and keeps one hard session: 3 x 8 min "
+                "at marathon pace on Thursday. Sunday is 75 minutes easy, in "
+                "the morning, as a rehearsal of race morning."
+            ),
+        },
+        "days": {
+            "Monday": {
+                "summary": "Easy 40 min",
+                "workouts": [
+                    {"sport": "running", "title": "Easy Run",
+                     "steps": _easy(40), "total_time": "40 min",
+                     "hr_target": EASY_HR, "muscle_groups": []},
+                ],
+                "rationale": "The day after 18 km at 165 bpm: easy, not marathon pace.",
+                "coach_note": "Slow on purpose. Under 150 bpm the whole way.",
+            },
+            "Tuesday": {
+                "summary": "Easy 40 min",
+                "workouts": [
+                    {"sport": "running", "title": "Easy Run",
+                     "steps": _easy(40), "total_time": "40 min",
+                     "hr_target": EASY_HR, "muscle_groups": []},
+                ],
+                "rationale": "A second easy day before the rest day.",
+                "coach_note": "Your calf and hip routine is fine today.",
+            },
+            "Wednesday": _rest("Rest", "Fresh legs for Thursday.", ""),
+            "Thursday": {
+                "summary": "3 x 8 min at marathon pace",
+                "workouts": [
+                    {"sport": "running", "title": "Marathon Pace Intervals",
+                     "steps": _mp_reps(3, cooldown="Easy jog, then 4 x 20 s strides"),
+                     "total_time": "53 min",
+                     "hr_target": "160-168 bpm", "muscle_groups": []},
+                ],
+                "rationale": "The week's one hard session: the taper keeps the intensity and drops the volume.",
+                "coach_note": ("Run the reps by heart rate: 160-168. Last week they went at 174-183, "
+                               "which is threshold, not marathon effort. Over 170, slow down."),
+            },
+            "Friday": {
+                "summary": "Easy 35 min",
+                "workouts": [
+                    {"sport": "running", "title": "Easy Run",
+                     "steps": _easy(35), "total_time": "35 min",
+                     "hr_target": EASY_HR, "muscle_groups": []},
+                ],
+                "rationale": "Easy the day after the session.",
+                "coach_note": "",
+            },
+            "Saturday": _rest("Rest", "Fresh legs for Sunday.", "Carb dinner, early night."),
+            "Sunday": {
+                "summary": "Long run: 75 min easy, in the morning",
+                "workouts": [
+                    {"sport": "running", "title": "Long Run",
+                     "steps": [
+                         {"type": "warmup", "duration": "10:00", "zone": 1,
+                          "description": "Very easy jog"},
+                         {"type": "main", "duration": "60:00", "zone": 2,
+                          "description": "Steady at long-run pace"},
+                         {"type": "cooldown", "duration": "05:00", "zone": 1,
+                          "description": "Easy jog or walk"},
+                     ],
+                     "total_time": "75 min", "hr_target": "142-159 bpm",
+                     "muscle_groups": []},
+                ],
+                "rationale": "One week out: long enough to keep the habit, short enough to cost nothing.",
+                "coach_note": ("Run it in the morning, as close to 6:45 as you can, with your race "
+                               "breakfast. Stay under 160 bpm; last Sunday drifted to 175."),
             },
         },
     },

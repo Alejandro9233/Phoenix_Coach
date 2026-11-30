@@ -76,7 +76,7 @@ def _run(plan, day):
 
 def test_only_the_written_weeks_are_hand_set(db):
     assert hand_set_week(TRIAL_WEEK) is not None
-    assert hand_set_week(date(2026, 11, 30)) is None
+    assert hand_set_week(date(2026, 12, 7)) is None
     week = hand_set_week(TRIAL_WEEK)
     week["days"]["Sunday"]["summary"] = "changed"
     assert HAND_SET_WEEKS[TRIAL_WEEK]["days"]["Sunday"]["summary"] != "changed"
@@ -212,3 +212,24 @@ def test_the_week_after_the_30_km_has_one_marathon_pace_session(db):
     assert long_run.get("fuel")
     for day in ("Monday", "Tuesday", "Wednesday", "Thursday", "Saturday", "Sunday"):
         assert coros_watch.workout_to_course(_run(plan, day))["sections"]
+
+
+def test_two_weeks_out_is_38_km_with_the_session_on_thursday_and_a_long_run(db):
+    monday = date(2026, 11, 30)
+    plan, violations = _persist(db, monday)
+    assert violations == []
+    workouts = [(d, w) for d, day in plan["days"].items() for w in day["workouts"]]
+    runs = [(d, w) for d, w in workouts if w["sport"] == "running"]
+    assert len(runs) == len(workouts) - 2          # two rest days, nothing else
+    km = sum(w.get("distance_km") or 0 for _, w in runs)
+    assert RUN_KM_PLAN[monday] * 0.95 <= km <= RUN_KM_PLAN[monday] * RUN_KM_PLAN_CAP
+    assert [d for d, w in runs if is_quality(w)] == ["Thursday"]
+
+    group = coros_watch.workout_to_course(_run(plan, "Thursday"))["sections"][1]
+    assert group["repeats"] == 3 and group["sets"][0]["targetValue"] == 8 * 60
+
+    long_run = _run(plan, "Sunday")
+    assert long_run["title"] == "Long Run" and long_run["total_time"] == "75 min"
+    assert max(runs, key=lambda r: r[1]["distance_km"])[0] == "Sunday"
+    for day, w in runs:
+        assert coros_watch.workout_to_course(w)["sections"]
