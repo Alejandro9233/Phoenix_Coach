@@ -123,9 +123,31 @@ def test_calendar_event_days_win():
 
 
 def test_pending_day_eats_c():
-    menu = today_menu(date(2026, 12, 11), datetime(2026, 12, 11, 9, 0), _plan("Friday", REST), PKG)
+    import copy
+    pkg = copy.deepcopy(PKG)
+    pkg["calendar"]["2026-12-11"]["tipo_dia"] = "PENDIENTE"
+    menu = today_menu(date(2026, 12, 11), datetime(2026, 12, 11, 9, 0), _plan("Friday", REST), pkg)
     assert menu["day_type"] == "C"
     assert "pending" in menu["reason"]
+
+
+def test_the_two_days_before_the_marathon_are_a_low_fiber_carb_load():
+    for day, name in ((date(2026, 12, 11), "Friday"), (date(2026, 12, 12), "Saturday")):
+        menu = today_menu(day, datetime(day.year, day.month, day.day, 9, 0), _plan(name, EASY), PKG)
+        assert (menu["day_type"], menu["source"], menu["no_deficit"]) == ("E", "calendar", True)
+        assert 9.5 * 74.3 <= menu["totals"]["carbs_g"] <= 12 * 74.3
+        assert menu["totals"]["fiber_g"] <= 22
+        eaten = {i["food_id"] for m in menu["meals"] for i in m["items"]}
+        assert not eaten & {"avena", "avena_generica", "chia", "moras"}
+
+
+def test_race_day_has_the_early_breakfast_and_gels_for_three_and_a_half_hours():
+    race = _w("running", "Monterrey Marathon (Marathon Pace)")
+    menu = today_menu(date(2026, 12, 13), datetime(2026, 12, 13, 3, 0), _plan("Sunday", race), PKG)
+    assert (menu["day_type"], menu["event"]) == ("R", "Maratón de Monterrey")
+    assert menu["meals"][0]["time"] == "4:15 AM" and menu["next_meal_index"] == 0
+    gels = [i["amount"] for m in menu["meals"] for i in m["items"] if i["food_id"] == "gel"]
+    assert gels == [1, 8]                      # one at the start line, 8 x 40 g = 91 g/h over 3.5 h
 
 
 def test_outside_calendar_without_plan_is_empty():

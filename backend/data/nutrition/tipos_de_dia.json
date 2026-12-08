@@ -2548,6 +2548,897 @@
         "dha_g": 0.41,
         "epa_dha_g": 1.01
       }
+    },
+    {
+      "codigo": "E",
+      "nombre": "Carga de carbohidrato",
+      "gasto_estimado_kcal": 2300,
+      "deficit_kcal": -1505.0,
+      "comidas": [
+        {
+          "hora": "7:00 AM",
+          "nombre": "Desayuno: bagels con mermelada y miel",
+          "items": [
+            {
+              "food_id": "bagel",
+              "cantidad": 206,
+              "unidad": "g",
+              "macros": {
+                "kcal": 548.0,
+                "proteina_g": 22.5,
+                "carbohidrato_g": 108.8,
+                "grasa_g": 2.5,
+                "grasa_saturada_g": 0.4,
+                "fibra_g": 3.5,
+                "sodio_mg": 970.0
+              }
+            },
+            {
+              "food_id": "mermelada",
+              "cantidad": 80,
+              "unidad": "g",
+              "macros": {
+                "kcal": 203.0,
+                "proteina_g": 0.0,
+                "carbohidrato_g": 50.6,
+                "grasa_g": 0.0,
+                "grasa_saturada_g": 0.0,
+                "fibra_g": 0.0,
+                "sodio_mg": 13.0
+              }
+            },
+            {
+              "food_id": "miel",
+              "cantidad": 30,
+              "unidad": "g",
+              "macros": {
+                "kcal": 96.0,
+                "proteina_g": 0.0,
+                "carbohidrato_g": 24.0,
+                "grasa_g": 0.0,
+                "grasa_saturada_g": 0.0,
+                "fibra_g": 0.0,
+                "sodio_mg": 0.0
+              }
+            },
+            {
+              "food_id": "leche",
+              "cantidad": 250,
+              "unidad": "ml",
+              "macros": {
+                "kcal": 110.0,
+                "proteina_g": 13.5,
+                "carbohidrato_g": 8.5,
+                "grasa_g": 2.5,
+                "grasa_saturada_g": 1.5,
+                "fibra_g": 0.0,
+                "sodio_mg": 82.0
+              }
+            },
+            {
+              "food_id": "espresso",
+              "cantidad": 60,
+              "unidad": "ml",
+              "macros": {
+                "kcal": 5.0,
+                "proteina_g": 0.1,
+                "carbohidrato_g": 1.0,
+                "grasa_g": 0.1,
+                "grasa_saturada_g": 0.1,
+                "fibra_g": 0.0,
+                "sodio_mg": 8.0
+              }
+            }
+          ],
+          "totales": {
+            "kcal": 962.0,
+            "proteina_g": 36.0,
+            "carbohidrato_g": 192.9,
+            "grasa_g": 5.1,
+            "grasa_saturada_g": 2.0,
+            "fibra_g": 3.5,
+            "sodio_mg": 1074.0
+          }
+        },
+        {
+          "hora": "10:00 AM",
+          "nombre": "Colación: pan con miel",
+          "items": [
+            {
+              "food_id": "pan",
+              "cantidad": 81,
+              "unidad": "g",
+              "macros": {
+                "kcal": 210.0,
+                "proteina_g": 6.9,
+                "carbohidrato_g": 41.0,
+                "grasa_g": 2.0,
+                "grasa_saturada_g": 0.8,
+                "fibra_g": 1.9,
+                "sodio_mg": 358.0
+              }
+            },
+            {
+              "food_id": "miel",
+              "cantidad": 55,
+              "unidad": "g",
+              "macros": {
+                "kcal": 176.0,
+                "proteina_g": 0.0,
+                "carbohidrato_g": 44.0,
+                "grasa_g": 0.0,
+                "grasa_saturada_g": 0.0,
+                "fibra_g": 0.0,
+                "sodio_mg": 0.0
+              }
+            },
+            {
+              "food_id": "leche",
+              "cantidad": 250,
+              "unidad": "ml",
+              "macros": {
+                "kcal": 110.0,
+                "proteina_g": 13.5,
+                "carbohidrato_g": 8.5,
+                "grasa_g": 2.5,
+                "grasa_saturada_g": 1.5,
+                "fibra_g": 0.0,
+                "sodio_mg": 82.0
+              }
+            }
+          ],
+          "totales": {
+            "kcal": 496.0,
+            "proteina_g": 20.4,
+            "carbohidrato_g": 93.5,
+            "grasa_g": 4.5,
+            "grasa_saturada_g": 2.3,
+            "fibra_g": 1.9,
+            "sodio_mg": 441.0
+          }
+        },
+        {
+          "hora": "1:00 PM",
+          "nombre": "Comida: spaghetti con pollo",
+          "items": [
+            {
+              "food_id": "pasta",
+              "cantidad": 350,
+              "unidad": "g",
+              "macros": {
+                "kcal": 598.0,
+                "proteina_g": 22.8,
+                "carbohidrato_g": 122.9,
+                "grasa_g": 1.8,
+                "grasa_saturada_g": 0.0,
+                "fibra_g": 7.4,
+                "sodio_mg": 7.0
+              }
+            },
+            {
+              "food_id": "pollo_cocido",
+              "cantidad": 120,
+              "unidad": "g",
+              "macros": {
+                "kcal": 155.0,
+                "proteina_g": 35.2,
+                "carbohidrato_g": 0.0,
+                "grasa_g": 1.6,
+                "grasa_saturada_g": 0.0,
+                "fibra_g": 0.0,
+                "sodio_mg": 288.0
+              }
+            },
+            {
+              "food_id": "pure",
+              "cantidad": 150,
+              "unidad": "g",
+              "macros": {
+                "kcal": 38.0,
+                "proteina_g": 1.4,
+                "carbohidrato_g": 7.8,
+                "grasa_g": 0.2,
+                "grasa_saturada_g": 0.0,
+                "fibra_g": 1.5,
+                "sodio_mg": 462.0
+              }
+            },
+            {
+              "food_id": "pan",
+              "cantidad": 54,
+              "unidad": "g",
+              "macros": {
+                "kcal": 140.0,
+                "proteina_g": 4.6,
+                "carbohidrato_g": 27.3,
+                "grasa_g": 1.4,
+                "grasa_saturada_g": 0.5,
+                "fibra_g": 1.3,
+                "sodio_mg": 239.0
+              }
+            }
+          ],
+          "totales": {
+            "kcal": 931.0,
+            "proteina_g": 63.9,
+            "carbohidrato_g": 158.0,
+            "grasa_g": 4.8,
+            "grasa_saturada_g": 0.5,
+            "fibra_g": 10.1,
+            "sodio_mg": 996.0
+          }
+        },
+        {
+          "hora": "4:00 PM",
+          "nombre": "Colación: bagel con mermelada",
+          "items": [
+            {
+              "food_id": "bagel",
+              "cantidad": 103,
+              "unidad": "g",
+              "macros": {
+                "kcal": 274.0,
+                "proteina_g": 11.2,
+                "carbohidrato_g": 54.4,
+                "grasa_g": 1.2,
+                "grasa_saturada_g": 0.2,
+                "fibra_g": 1.8,
+                "sodio_mg": 485.0
+              }
+            },
+            {
+              "food_id": "mermelada",
+              "cantidad": 70,
+              "unidad": "g",
+              "macros": {
+                "kcal": 177.0,
+                "proteina_g": 0.0,
+                "carbohidrato_g": 44.3,
+                "grasa_g": 0.0,
+                "grasa_saturada_g": 0.0,
+                "fibra_g": 0.0,
+                "sodio_mg": 11.0
+              }
+            },
+            {
+              "food_id": "miel",
+              "cantidad": 20,
+              "unidad": "g",
+              "macros": {
+                "kcal": 64.0,
+                "proteina_g": 0.0,
+                "carbohidrato_g": 16.0,
+                "grasa_g": 0.0,
+                "grasa_saturada_g": 0.0,
+                "fibra_g": 0.0,
+                "sodio_mg": 0.0
+              }
+            }
+          ],
+          "totales": {
+            "kcal": 515.0,
+            "proteina_g": 11.2,
+            "carbohidrato_g": 114.7,
+            "grasa_g": 1.2,
+            "grasa_saturada_g": 0.2,
+            "fibra_g": 1.8,
+            "sodio_mg": 496.0
+          }
+        },
+        {
+          "hora": "6:30 PM",
+          "nombre": "Cena: arroz blanco con pollo",
+          "items": [
+            {
+              "food_id": "arroz",
+              "cantidad": 500,
+              "unidad": "g",
+              "macros": {
+                "kcal": 650.0,
+                "proteina_g": 13.4,
+                "carbohidrato_g": 139.0,
+                "grasa_g": 1.4,
+                "grasa_saturada_g": 0.4,
+                "fibra_g": 2.0,
+                "sodio_mg": 5.0
+              }
+            },
+            {
+              "food_id": "pollo_cocido",
+              "cantidad": 100,
+              "unidad": "g",
+              "macros": {
+                "kcal": 129.0,
+                "proteina_g": 29.3,
+                "carbohidrato_g": 0.0,
+                "grasa_g": 1.3,
+                "grasa_saturada_g": 0.0,
+                "fibra_g": 0.0,
+                "sodio_mg": 240.0
+              }
+            },
+            {
+              "food_id": "pure",
+              "cantidad": 100,
+              "unidad": "g",
+              "macros": {
+                "kcal": 25.0,
+                "proteina_g": 0.9,
+                "carbohidrato_g": 5.2,
+                "grasa_g": 0.1,
+                "grasa_saturada_g": 0.0,
+                "fibra_g": 1.0,
+                "sodio_mg": 308.0
+              }
+            },
+            {
+              "food_id": "miel",
+              "cantidad": 25,
+              "unidad": "g",
+              "macros": {
+                "kcal": 80.0,
+                "proteina_g": 0.0,
+                "carbohidrato_g": 20.0,
+                "grasa_g": 0.0,
+                "grasa_saturada_g": 0.0,
+                "fibra_g": 0.0,
+                "sodio_mg": 0.0
+              }
+            }
+          ],
+          "totales": {
+            "kcal": 885.0,
+            "proteina_g": 43.7,
+            "carbohidrato_g": 164.2,
+            "grasa_g": 2.8,
+            "grasa_saturada_g": 0.4,
+            "fibra_g": 3.0,
+            "sodio_mg": 553.0
+          }
+        },
+        {
+          "hora": "Diario",
+          "nombre": "Suplementos",
+          "items": [
+            {
+              "food_id": "salmon",
+              "cantidad": 2,
+              "unidad": "unidad",
+              "macros": {
+                "kcal": 16.0,
+                "proteina_g": 0.5,
+                "carbohidrato_g": 0.2,
+                "grasa_g": 1.4,
+                "grasa_saturada_g": 0.2,
+                "fibra_g": 0,
+                "sodio_mg": 0.0
+              }
+            },
+            {
+              "food_id": "vitc",
+              "cantidad": 0.5,
+              "unidad": "unidad",
+              "macros": {
+                "kcal": 0.0,
+                "proteina_g": 0.0,
+                "carbohidrato_g": 0.0,
+                "grasa_g": 0.0,
+                "grasa_saturada_g": 0.0,
+                "fibra_g": 0.0,
+                "sodio_mg": 0.0
+              }
+            },
+            {
+              "food_id": "magnesio",
+              "cantidad": 2,
+              "unidad": "unidad",
+              "macros": {
+                "kcal": 0.0,
+                "proteina_g": 0,
+                "carbohidrato_g": 0,
+                "grasa_g": 0,
+                "grasa_saturada_g": 0,
+                "fibra_g": 0,
+                "sodio_mg": 0.0
+              }
+            }
+          ],
+          "totales": {
+            "kcal": 16.0,
+            "proteina_g": 0.5,
+            "carbohidrato_g": 0.2,
+            "grasa_g": 1.4,
+            "grasa_saturada_g": 0.2,
+            "fibra_g": 0.0,
+            "sodio_mg": 0.0
+          }
+        }
+      ],
+      "totales": {
+        "kcal": 3805.0,
+        "proteina_g": 175.7,
+        "carbohidrato_g": 723.5,
+        "grasa_g": 20.0,
+        "grasa_saturada_g": 5.6,
+        "fibra_g": 20.3,
+        "sodio_mg": 3559.0
+      },
+      "proteina_g_por_kg": 2.36,
+      "carbohidrato_g_por_kg": 9.74,
+      "grasa_pct_kcal": 4.7,
+      "micros_totales": {
+        "vitA_ug": 399.57,
+        "vitC_mg": 1031.61,
+        "vitD_ug": 2.5,
+        "vitE_mg": 6.12,
+        "vitK_ug": 8.5,
+        "tiamina_mg": 4.16,
+        "riboflavina_mg": 3.4,
+        "niacina_mg": 61.95,
+        "b6_mg": 3.63,
+        "folato_ug": 1426.07,
+        "b12_ug": 3.07,
+        "colina_mg": 448.13,
+        "calcio_mg": 1578.86,
+        "hierro_mg": 29.93,
+        "magnesio_mg": 673.8,
+        "fosforo_mg": 1830.62,
+        "potasio_mg": 3506.46,
+        "zinc_mg": 16.82,
+        "cobre_mg": 2.14,
+        "selenio_ug": 315.81,
+        "manganeso_mg": 6.49,
+        "ala_g": 0.5,
+        "epa_g": 0.61,
+        "dha_g": 0.41,
+        "epa_dha_g": 1.02
+      }
+    },
+    {
+      "codigo": "R",
+      "nombre": "Día de carrera",
+      "gasto_estimado_kcal": 5000,
+      "deficit_kcal": 715.0,
+      "comidas": [
+        {
+          "hora": "4:15 AM",
+          "nombre": "Desayuno de carrera",
+          "items": [
+            {
+              "food_id": "bagel",
+              "cantidad": 154.5,
+              "unidad": "g",
+              "macros": {
+                "kcal": 411.0,
+                "proteina_g": 16.8,
+                "carbohidrato_g": 81.6,
+                "grasa_g": 1.9,
+                "grasa_saturada_g": 0.3,
+                "fibra_g": 2.6,
+                "sodio_mg": 728.0
+              }
+            },
+            {
+              "food_id": "mermelada",
+              "cantidad": 60,
+              "unidad": "g",
+              "macros": {
+                "kcal": 152.0,
+                "proteina_g": 0.0,
+                "carbohidrato_g": 38.0,
+                "grasa_g": 0.0,
+                "grasa_saturada_g": 0.0,
+                "fibra_g": 0.0,
+                "sodio_mg": 10.0
+              }
+            },
+            {
+              "food_id": "platano",
+              "cantidad": 120,
+              "unidad": "g",
+              "macros": {
+                "kcal": 107.0,
+                "proteina_g": 1.3,
+                "carbohidrato_g": 24.2,
+                "grasa_g": 0.4,
+                "grasa_saturada_g": 0.1,
+                "fibra_g": 3.1,
+                "sodio_mg": 1.0
+              }
+            },
+            {
+              "food_id": "espresso",
+              "cantidad": 60,
+              "unidad": "ml",
+              "macros": {
+                "kcal": 5.0,
+                "proteina_g": 0.1,
+                "carbohidrato_g": 1.0,
+                "grasa_g": 0.1,
+                "grasa_saturada_g": 0.1,
+                "fibra_g": 0.0,
+                "sodio_mg": 8.0
+              }
+            },
+            {
+              "food_id": "leche",
+              "cantidad": 100,
+              "unidad": "ml",
+              "macros": {
+                "kcal": 44.0,
+                "proteina_g": 5.4,
+                "carbohidrato_g": 3.4,
+                "grasa_g": 1.0,
+                "grasa_saturada_g": 0.6,
+                "fibra_g": 0.0,
+                "sodio_mg": 33.0
+              }
+            }
+          ],
+          "totales": {
+            "kcal": 719.0,
+            "proteina_g": 23.6,
+            "carbohidrato_g": 148.2,
+            "grasa_g": 3.4,
+            "grasa_saturada_g": 1.1,
+            "fibra_g": 5.7,
+            "sodio_mg": 780.0
+          }
+        },
+        {
+          "hora": "6:30 AM",
+          "nombre": "Antes de la salida",
+          "items": [
+            {
+              "food_id": "gel",
+              "cantidad": 1,
+              "unidad": "unidad",
+              "macros": {
+                "kcal": 160.0,
+                "proteina_g": 0,
+                "carbohidrato_g": 40,
+                "grasa_g": 0,
+                "grasa_saturada_g": 0,
+                "fibra_g": 0,
+                "sodio_mg": 0.0
+              }
+            }
+          ],
+          "totales": {
+            "kcal": 160.0,
+            "proteina_g": 0.0,
+            "carbohidrato_g": 40.0,
+            "grasa_g": 0.0,
+            "grasa_saturada_g": 0.0,
+            "fibra_g": 0.0,
+            "sodio_mg": 0.0
+          }
+        },
+        {
+          "hora": "6:45 AM",
+          "nombre": "Durante el maratón · 90 g/h: 1 gel cada 25 min desde el min 15",
+          "items": [
+            {
+              "food_id": "gel",
+              "cantidad": 8,
+              "unidad": "unidad",
+              "macros": {
+                "kcal": 1280.0,
+                "proteina_g": 0,
+                "carbohidrato_g": 320,
+                "grasa_g": 0,
+                "grasa_saturada_g": 0,
+                "fibra_g": 0,
+                "sodio_mg": 0.0
+              }
+            },
+            {
+              "food_id": "multilyte",
+              "cantidad": 1,
+              "unidad": "unidad",
+              "macros": {
+                "kcal": 3.0,
+                "proteina_g": 0,
+                "carbohidrato_g": 0.7,
+                "grasa_g": 0,
+                "grasa_saturada_g": 0,
+                "fibra_g": 0.3,
+                "sodio_mg": 210.0
+              }
+            }
+          ],
+          "totales": {
+            "kcal": 1283.0,
+            "proteina_g": 0.0,
+            "carbohidrato_g": 320.7,
+            "grasa_g": 0.0,
+            "grasa_saturada_g": 0.0,
+            "fibra_g": 0.3,
+            "sodio_mg": 210.0
+          }
+        },
+        {
+          "hora": "10:30 AM",
+          "nombre": "Al terminar",
+          "items": [
+            {
+              "food_id": "bagel",
+              "cantidad": 103,
+              "unidad": "g",
+              "macros": {
+                "kcal": 274.0,
+                "proteina_g": 11.2,
+                "carbohidrato_g": 54.4,
+                "grasa_g": 1.2,
+                "grasa_saturada_g": 0.2,
+                "fibra_g": 1.8,
+                "sodio_mg": 485.0
+              }
+            },
+            {
+              "food_id": "miel",
+              "cantidad": 20,
+              "unidad": "g",
+              "macros": {
+                "kcal": 64.0,
+                "proteina_g": 0.0,
+                "carbohidrato_g": 16.0,
+                "grasa_g": 0.0,
+                "grasa_saturada_g": 0.0,
+                "fibra_g": 0.0,
+                "sodio_mg": 0.0
+              }
+            },
+            {
+              "food_id": "leche",
+              "cantidad": 250,
+              "unidad": "ml",
+              "macros": {
+                "kcal": 110.0,
+                "proteina_g": 13.5,
+                "carbohidrato_g": 8.5,
+                "grasa_g": 2.5,
+                "grasa_saturada_g": 1.5,
+                "fibra_g": 0.0,
+                "sodio_mg": 82.0
+              }
+            },
+            {
+              "food_id": "whey",
+              "cantidad": 31,
+              "unidad": "g",
+              "macros": {
+                "kcal": 110.0,
+                "proteina_g": 25.0,
+                "carbohidrato_g": 0.0,
+                "grasa_g": 0.5,
+                "grasa_saturada_g": 0.0,
+                "fibra_g": 0.0,
+                "sodio_mg": 190.0
+              }
+            }
+          ],
+          "totales": {
+            "kcal": 558.0,
+            "proteina_g": 49.7,
+            "carbohidrato_g": 78.9,
+            "grasa_g": 4.2,
+            "grasa_saturada_g": 1.7,
+            "fibra_g": 1.8,
+            "sodio_mg": 758.0
+          }
+        },
+        {
+          "hora": "1:30 PM",
+          "nombre": "Comida: ramen de atún y camarón",
+          "items": [
+            {
+              "food_id": "maruchan",
+              "cantidad": 585,
+              "unidad": "g",
+              "macros": {
+                "kcal": 366.0,
+                "proteina_g": 8.2,
+                "carbohidrato_g": 50.3,
+                "grasa_g": 14.6,
+                "grasa_saturada_g": 7.0,
+                "fibra_g": 2.9,
+                "sodio_mg": 1620.0
+              }
+            },
+            {
+              "food_id": "atun",
+              "cantidad": 200,
+              "unidad": "g",
+              "macros": {
+                "kcal": 186.0,
+                "proteina_g": 42.7,
+                "carbohidrato_g": 2.6,
+                "grasa_g": 0.6,
+                "grasa_saturada_g": 0.2,
+                "fibra_g": 0.0,
+                "sodio_mg": 457.0
+              }
+            }
+          ],
+          "totales": {
+            "kcal": 552.0,
+            "proteina_g": 50.9,
+            "carbohidrato_g": 52.9,
+            "grasa_g": 15.2,
+            "grasa_saturada_g": 7.2,
+            "fibra_g": 2.9,
+            "sodio_mg": 2078.0
+          }
+        },
+        {
+          "hora": "6:30 PM",
+          "nombre": "Cena: spaghetti con carne",
+          "items": [
+            {
+              "food_id": "pasta",
+              "cantidad": 290,
+              "unidad": "g",
+              "macros": {
+                "kcal": 496.0,
+                "proteina_g": 18.8,
+                "carbohidrato_g": 101.8,
+                "grasa_g": 1.4,
+                "grasa_saturada_g": 0.0,
+                "fibra_g": 6.1,
+                "sodio_mg": 6.0
+              }
+            },
+            {
+              "food_id": "carne",
+              "cantidad": 200,
+              "unidad": "g",
+              "macros": {
+                "kcal": 432.0,
+                "proteina_g": 39.0,
+                "carbohidrato_g": 0.2,
+                "grasa_g": 30.6,
+                "grasa_saturada_g": 14.6,
+                "fibra_g": 0.0,
+                "sodio_mg": 102.0
+              }
+            },
+            {
+              "food_id": "pure",
+              "cantidad": 240,
+              "unidad": "g",
+              "macros": {
+                "kcal": 61.0,
+                "proteina_g": 2.2,
+                "carbohidrato_g": 12.5,
+                "grasa_g": 0.2,
+                "grasa_saturada_g": 0.0,
+                "fibra_g": 2.4,
+                "sodio_mg": 739.0
+              }
+            },
+            {
+              "food_id": "spray",
+              "cantidad": 1,
+              "unidad": "g",
+              "macros": {
+                "kcal": 9.0,
+                "proteina_g": 0.0,
+                "carbohidrato_g": 0.0,
+                "grasa_g": 1.0,
+                "grasa_saturada_g": 0.9,
+                "fibra_g": 0.0,
+                "sodio_mg": 0.0
+              }
+            }
+          ],
+          "totales": {
+            "kcal": 997.0,
+            "proteina_g": 60.0,
+            "carbohidrato_g": 114.5,
+            "grasa_g": 33.3,
+            "grasa_saturada_g": 15.5,
+            "fibra_g": 8.5,
+            "sodio_mg": 847.0
+          }
+        },
+        {
+          "hora": "Diario",
+          "nombre": "Suplementos",
+          "items": [
+            {
+              "food_id": "salmon",
+              "cantidad": 2,
+              "unidad": "unidad",
+              "macros": {
+                "kcal": 16.0,
+                "proteina_g": 0.5,
+                "carbohidrato_g": 0.2,
+                "grasa_g": 1.4,
+                "grasa_saturada_g": 0.2,
+                "fibra_g": 0,
+                "sodio_mg": 0.0
+              }
+            },
+            {
+              "food_id": "vitc",
+              "cantidad": 0.5,
+              "unidad": "unidad",
+              "macros": {
+                "kcal": 0.0,
+                "proteina_g": 0.0,
+                "carbohidrato_g": 0.0,
+                "grasa_g": 0.0,
+                "grasa_saturada_g": 0.0,
+                "fibra_g": 0.0,
+                "sodio_mg": 0.0
+              }
+            },
+            {
+              "food_id": "magnesio",
+              "cantidad": 2,
+              "unidad": "unidad",
+              "macros": {
+                "kcal": 0.0,
+                "proteina_g": 0,
+                "carbohidrato_g": 0,
+                "grasa_g": 0,
+                "grasa_saturada_g": 0,
+                "fibra_g": 0,
+                "sodio_mg": 0.0
+              }
+            }
+          ],
+          "totales": {
+            "kcal": 16.0,
+            "proteina_g": 0.5,
+            "carbohidrato_g": 0.2,
+            "grasa_g": 1.4,
+            "grasa_saturada_g": 0.2,
+            "fibra_g": 0.0,
+            "sodio_mg": 0.0
+          }
+        }
+      ],
+      "totales": {
+        "kcal": 4285.0,
+        "proteina_g": 184.8,
+        "carbohidrato_g": 755.4,
+        "grasa_g": 57.5,
+        "grasa_saturada_g": 25.7,
+        "fibra_g": 19.2,
+        "sodio_mg": 4673.0
+      },
+      "proteina_g_por_kg": 2.49,
+      "carbohidrato_g_por_kg": 10.17,
+      "grasa_pct_kcal": 12.1,
+      "micros_totales": {
+        "vitA_ug": 693.39,
+        "vitC_mg": 1148.13,
+        "vitD_ug": 13.25,
+        "vitE_mg": 13.83,
+        "vitK_ug": 18.95,
+        "tiamina_mg": 3.08,
+        "riboflavina_mg": 3.16,
+        "niacina_mg": 53.86,
+        "b6_mg": 2.91,
+        "folato_ug": 999.08,
+        "b12_ug": 12.94,
+        "colina_mg": 452.05,
+        "calcio_mg": 1538.57,
+        "hierro_mg": 25.97,
+        "magnesio_mg": 738.14,
+        "fosforo_mg": 1900.33,
+        "potasio_mg": 3712.07,
+        "zinc_mg": 21.96,
+        "cobre_mg": 2.46,
+        "selenio_ug": 341.03,
+        "manganeso_mg": 4.2,
+        "ala_g": 0.36,
+        "epa_g": 0.77,
+        "dha_g": 0.74,
+        "epa_dha_g": 1.51
+      }
     }
   ]
 }

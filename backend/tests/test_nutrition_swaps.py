@@ -40,7 +40,10 @@ def test_committed_swaps_pass_every_rule():
 
 
 def test_the_package_has_swaps_on_every_day_type():
-    for code, t in PKG["types"].items():
+    # The plan's four. The carb load (E) and race day (R) are eaten as written.
+    from backend.services.nutrition import DAY_TYPES
+    for code in DAY_TYPES:
+        t = PKG["types"][code]
         assert any(i.get("alternativas") for m in t["comidas"] for i in m["items"]), code
 
 

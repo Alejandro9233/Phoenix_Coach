@@ -22,6 +22,11 @@ The calendar still wins on its fixed days — an event, a sin_deficit day, or
 PENDIENTE (no menu yet, eat C) — because the plan can't know "eat a full C
 the day before the half". No stored plan: the calendar's guess, labelled.
 
+Two more day types exist only as calendar days (2026-12-08): E, the carb
+load on the two days before the marathon (~10 g/kg, low fiber), and R, race
+day (4:15 AM breakfast, gels at 90 g/h for 3.5 h). The plan never picks
+them, so they are not in DAY_TYPES or _RANK.
+
 Reads the stored plan only; never generates one. A menu card must not start
 an LLM run, and a failed generation must not take the menu down with it.
 

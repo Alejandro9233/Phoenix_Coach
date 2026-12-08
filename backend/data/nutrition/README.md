@@ -66,7 +66,7 @@ Gasto desde el 29 oct 2026: mantenimiento de 2,025 kcal sin entreno (Katch-McArd
 2. Toma ese tipo en `tipos_de_dia.json`. Ya trae `totales` y `micros_totales` precalculados.
 3. Si permites cambiar cantidades o alimentos, recalcula con `alimentos.json`. Verifiqué que el recálculo coincide exacto con los totales exportados.
 
-El tipo `PENDIENTE` (11, 12 y 13 dic) todavía no tiene menú. Mientras tanto, muestra la nota del día y usa un día C sin recortar.
+Un día `PENDIENTE` no tiene menú: muestra la nota del día y usa un día C sin recortar. Hoy no queda ninguno: el 11 y 12 dic son tipo `E` (carga de carbohidrato: ~10 g/kg, ~20 g de fibra, sin avena, chía ni moras) y el 13 dic es tipo `R` (día de carrera: desayuno 4:15 AM, 1 gel antes de la salida y 8 en carrera a 90 g/h). `E` y `R` solo los pone el calendario; el plan nunca los elige (8 dic 2026).
 
 ## Reglas que la app debería respetar
 

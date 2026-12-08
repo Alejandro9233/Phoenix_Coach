@@ -384,28 +384,28 @@
       "fecha": "2026-12-11",
       "dia_semana": "vie",
       "fase": "Semana de carrera",
-      "tipo_dia": "PENDIENTE",
+      "tipo_dia": "E",
       "sin_deficit": true,
       "evento": "Carga de carbohidrato",
-      "nota": "Menú de carga pendiente (10–12 g/kg)."
+      "nota": "Carga: ~10 g/kg de carbohidrato, poca fibra y poca grasa. Sin avena, chía ni moras hasta después de la carrera."
     },
     {
       "fecha": "2026-12-12",
       "dia_semana": "sáb",
       "fase": "Semana de carrera",
-      "tipo_dia": "PENDIENTE",
+      "tipo_dia": "E",
       "sin_deficit": true,
       "evento": "Carga de carbohidrato",
-      "nota": "Menú de carga pendiente (10–12 g/kg)."
+      "nota": "Carga: ~10 g/kg de carbohidrato, poca fibra y poca grasa. Sin avena, chía ni moras hasta después de la carrera."
     },
     {
       "fecha": "2026-12-13",
       "dia_semana": "dom",
       "fase": "Semana de carrera",
-      "tipo_dia": "PENDIENTE",
+      "tipo_dia": "R",
       "sin_deficit": true,
       "evento": "Maratón de Monterrey",
-      "nota": "Menú del día de carrera pendiente."
+      "nota": "Desayuno a las 4:15 AM, salida 6:45 AM. Geles a 90 g/h: uno cada 25 min desde el min 15."
     }
   ]
 }

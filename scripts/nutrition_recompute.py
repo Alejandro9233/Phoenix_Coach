@@ -60,9 +60,9 @@ def recompute(t):
     t["micros_totales"] = {k: m.get(k, 0.0) for k in t["micros_totales"]}
 
 
-only = next((a.split("=")[1] for a in sys.argv if a.startswith("--only=")), "ABCD")
+only = next((a.split("=")[1] for a in sys.argv if a.startswith("--only=")), None)
 for t in doc["tipos_de_dia"]:
-    if t["codigo"] in only:
+    if only is None or t["codigo"] in only:
         recompute(t)
 (D / "tipos_de_dia.json").write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n")
 for t in doc["tipos_de_dia"]:
