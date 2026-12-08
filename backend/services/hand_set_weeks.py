@@ -49,6 +49,15 @@ on Sunday morning, about 38 km. The goal is sub-3:30 since that day; the
 week before he ran the marathon-pace reps at 4:30/km and 174-183 bpm, so
 the notes hold him to heart rate.
 
+The 2026-12-07 week is race week (Monterrey, Sunday Dec 13, 6:45 AM, goal
+sub-3:30). The generated week read a 34 km taper week as "missed the entire
+previous week" and wrote 78-min runs on Monday and Tuesday and 64 min on
+Thursday, 35 km of easy running before the race; the race itself, titled
+"Marathon", was stamped at easy pace (6:03-6:42/km, 294 min). Four gate
+warnings shipped with it. Written here instead: short easy runs, a last
+touch of marathon pace on Wednesday, a shakeout on Saturday, and the race
+as one marathon-pace block so the stamp gives it the goal pace.
+
 Mid-week replans, adapt-today and triage still go through the LLM for the
 days they rewrite.
 """
@@ -606,6 +615,90 @@ HAND_SET_WEEKS = {
                 "rationale": "One week out: long enough to keep the habit, short enough to cost nothing.",
                 "coach_note": ("Run it in the morning, as close to 6:45 as you can, with your race "
                                "breakfast. Stay under 160 bpm; last Sunday drifted to 175."),
+            },
+        },
+    },
+    date(2026, 12, 7): {
+        "week_summary": {
+            "focus": "Race week: short and easy, the marathon on Sunday",
+            "rationale": (
+                "The work is done. This week only keeps the legs moving: "
+                "about 17 km of short easy runs, 10 minutes at marathon pace "
+                "on Wednesday so the pace feels familiar, and a shakeout on "
+                "Saturday. Sunday is the Monterrey Marathon, 6:45 AM."
+            ),
+        },
+        "days": {
+            "Monday": _rest("Rest", "Gym only; no run.", ""),
+            "Tuesday": {
+                "summary": "Easy 30 min with strides",
+                "workouts": [
+                    {"sport": "running", "title": "Easy Run",
+                     "steps": _easy(30, strides=True), "total_time": "30 min",
+                     "hr_target": EASY_HR, "muscle_groups": []},
+                ],
+                "rationale": "Short and easy; the strides keep the legs quick.",
+                "coach_note": "Run it in the morning if you can. No leg work in the gym from here to Sunday.",
+            },
+            "Wednesday": {
+                "summary": "2 x 5 min at marathon pace",
+                "workouts": [
+                    {"sport": "running", "title": "Marathon Pace Intervals",
+                     "steps": [
+                         {"type": "warmup", "duration": "15:00", "zone": 1,
+                          "description": "Easy jog"},
+                         {"type": "main", "duration": "05:00", "zone": 3,
+                          "description": "At marathon pace"},
+                         {"type": "recovery", "duration": "02:00", "zone": 1,
+                          "description": "Easy jog"},
+                         {"type": "main", "duration": "05:00", "zone": 3,
+                          "description": "At marathon pace"},
+                         {"type": "cooldown", "duration": "08:00", "zone": 1,
+                          "description": "Easy jog"},
+                     ],
+                     "total_time": "35 min", "hr_target": "160-168 bpm",
+                     "muscle_groups": []},
+                ],
+                "rationale": "The last touch of race pace: enough to remember it, too short to tire.",
+                "coach_note": "Ten minutes, no more. It should feel easy; if it doesn't, jog it.",
+            },
+            "Thursday": _rest("Rest", "Fresh legs for Sunday.",
+                              "Your calf and hip routine is fine, gently. Start the carbs today."),
+            "Friday": {
+                "summary": "Easy 25 min",
+                "workouts": [
+                    {"sport": "running", "title": "Easy Run",
+                     "steps": _easy(25), "total_time": "25 min",
+                     "hr_target": EASY_HR, "muscle_groups": []},
+                ],
+                "rationale": "Keeps the legs moving two days out.",
+                "coach_note": "Carbs high, water and salt. Early night: this is the sleep that counts.",
+            },
+            "Saturday": {
+                "summary": "Shakeout 15 min with strides",
+                "workouts": [
+                    {"sport": "running", "title": "Shakeout",
+                     "steps": _easy(15, strides=True), "total_time": "15 min",
+                     "hr_target": EASY_HR, "muscle_groups": []},
+                ],
+                "rationale": "Loosens the legs the day before.",
+                "coach_note": "Lay out your kit and gels. Carb dinner, early, nothing new.",
+            },
+            "Sunday": {
+                "summary": "Monterrey Marathon, 6:45 AM: goal sub-3:30",
+                "workouts": [
+                    {"sport": "running", "title": "Monterrey Marathon (Marathon Pace)",
+                     "steps": [
+                         {"type": "main", "duration": "210:00", "zone": 3,
+                          "description": "42.195 km at marathon pace"},
+                     ],
+                     "total_time": "210 min", "hr_target": "160-168 bpm",
+                     "muscle_groups": []},
+                ],
+                "rationale": "The race. Sub-3:30 is 4:59 per km.",
+                "coach_note": ("Start at 5:00-5:05 per km and hold it to km 30; nothing faster before that, "
+                               "however good you feel. Heart rate under 168 until then. After km 30, "
+                               "whatever is left. Race breakfast by 4:30, a 10-minute jog before the start."),
             },
         },
     },

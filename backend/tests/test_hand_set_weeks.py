@@ -76,7 +76,7 @@ def _run(plan, day):
 
 def test_only_the_written_weeks_are_hand_set(db):
     assert hand_set_week(TRIAL_WEEK) is not None
-    assert hand_set_week(date(2026, 12, 7)) is None
+    assert hand_set_week(date(2026, 12, 14)) is None
     week = hand_set_week(TRIAL_WEEK)
     week["days"]["Sunday"]["summary"] = "changed"
     assert HAND_SET_WEEKS[TRIAL_WEEK]["days"]["Sunday"]["summary"] != "changed"
@@ -232,4 +232,23 @@ def test_two_weeks_out_is_38_km_with_the_session_on_thursday_and_a_long_run(db):
     assert long_run["title"] == "Long Run" and long_run["total_time"] == "75 min"
     assert max(runs, key=lambda r: r[1]["distance_km"])[0] == "Sunday"
     for day, w in runs:
+        assert coros_watch.workout_to_course(w)["sections"]
+
+
+def test_race_week_is_short_and_the_race_is_stamped_at_goal_pace(db):
+    monday = date(2026, 12, 7)
+    plan, violations = _persist(db, monday)
+    assert violations == []
+    runs = [(d, w) for d, day in plan["days"].items() for w in day["workouts"]
+            if w["sport"] == "running"]
+    before = [w for d, w in runs if d != "Sunday"]
+    assert sum(w["distance_km"] for w in before) <= 20
+    assert max(int(w["total_time"].split()[0]) for w in before) <= 35
+
+    race = _run(plan, "Sunday")
+    assert race["pace_target"] == "4:39-4:49/km"      # the model's marathon band
+    assert race["total_time"] == "210 min"
+    assert [s["type"] for s in race["steps"]] == ["main"]
+    assert race.get("fuel")
+    for _, w in runs:
         assert coros_watch.workout_to_course(w)["sections"]
